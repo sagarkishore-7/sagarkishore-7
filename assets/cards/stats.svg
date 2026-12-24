@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sagar Kishore&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  : 3594, Total PRs: 2380</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  : 3613, Total PRs: 2397</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 135.0389250097148;
+        stroke-dashoffset: 134.99354033568875;
       }
     }
   
